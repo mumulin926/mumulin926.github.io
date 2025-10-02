@@ -1,0 +1,52 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* --- 標題樣式 --- */
+h1 {
+    text-align: center; /* 文字置中 */
+    color: #0056b3; /* 換一個專業的藍色 */
+}
+
+h2 {
+    border-bottom: 2px solid #0056b3; /* 在標題下方加上底線 */
+    padding-bottom: 5px; /* 讓底線跟文字有點距離 */
+    margin-top: 30px; /* 讓每個區塊的上邊距更明顯 */
+}
+
+/* --- 分隔線樣式 --- */
+hr {
+    border: none; /* 移除預設的邊框 */
+    border-top: 1px solid #eeeeee; /* 換成一條 1px 的淺灰色實線 */
+    margin: 20px 0; /* 調整上下邊距 */
+}
+
+/* --- 列表樣式 --- */
+ul {
+    padding-left: 20px; /* 調整整個列表的左邊內距 */
+}
+
+/* --- 連結樣式 --- */
+a {
+    color: #007bff; /* 設定一個鮮豔的藍色 */
+    text-decoration: none; /* 移除預設的底線 */
+}
+
+a:hover {
+    text-decoration: underline; /* 當滑鼠移上去 (hover) 時，才顯示底線 */
+    color: #0056b3; /* 滑鼠移上去時，顏色變深 */
+}
